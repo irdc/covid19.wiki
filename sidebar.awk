@@ -11,6 +11,10 @@ FILENAME == "mutaties.csv" && FNR > 1 {
 
 FILENAME == "mutaties.csv" { next }
 
+/^\*/ {
+	update = 0
+}
+
 /^\* Varianten/ && update == 0 {
 	update = 1
 	print "* Varianten <!-- Deze sectie wordt automatisch bijgewerkt door sidebar.awk -->"
@@ -44,10 +48,6 @@ FILENAME == "mutaties.csv" { next }
 	}
 
 	next
-}
-
-/^\*/ {
-	update = 0
 }
 
 update == 0 {
