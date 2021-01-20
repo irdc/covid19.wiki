@@ -2,6 +2,7 @@ Stabiliseert [S-eiwit](S-eiwit).
 
 ## Varianten <!-- Deze sectie wordt automatisch bijgewerkt door mutatie.awk -->
 * [B.1](Variant-B.1)
+* [B.1.1.298](Variant-B.1.1.298)
 * [B.1.1.7](Variant-B.1.1.7)
 * [B.1.351](Variant-B.1.351)
 

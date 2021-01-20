@@ -5,6 +5,7 @@
   * [Ad26.COV2.S](Ad26.COV2.S)
 * Varianten <!-- Deze sectie wordt automatisch bijgewerkt door sidebar.awk -->
   * [B.1](Variant-B.1)
+  * [B.1.1.298](Variant-B.1.1.298)
   * [B.1.1.7](Variant-B.1.1.7)
   * [B.1.351](Variant-B.1.351)
 * Mutaties <!-- Deze sectie wordt automatisch bijgewerkt door sidebar.awk -->
@@ -33,14 +34,18 @@
     * [D215G](Mutatie-S-D215G)
     * [R246I](Mutatie-S-R246I)
     * [K417N](Mutatie-S-K417N)
+    * [Y453F](Mutatie-S-Y453F)
     * [E484K](Mutatie-S-E484K)
     * [N501Y](Mutatie-S-N501Y)
     * [A570D](Mutatie-S-A570D)
     * [D614G](Mutatie-S-D614G)
     * [P681H](Mutatie-S-P681H)
+    * [I692V](Mutatie-S-I692V)
     * [A701V](Mutatie-S-A701V)
     * [T716I](Mutatie-S-T716I)
     * [S982A](Mutatie-S-S982A)
     * [D1118H](Mutatie-S-D1118H)
+    * [S1147L](Mutatie-S-S1147L)
+    * [M1229I](Mutatie-S-M1229I)
 * Tests
   * [S-dropout](S-dropout)
