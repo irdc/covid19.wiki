@@ -19,5 +19,6 @@ Geen ernstiger ziekteverloop.
 
 ## Zie ook
 * [S-dropout](S-dropout)
+* [Wikipedia](https://en.wikipedia.org/wiki/Lineage_B.1.1.7)
 
 ## Bronnen
