@@ -2,17 +2,13 @@
 * [N](Eiwit-N)
   * [P80R](Mutatie-N-P80R)
 * [ORF1ab](Eiwit-ORF1ab)
-  * [synT733C](Mutatie-ORF1ab-synT733C)
   * [S1188L](Mutatie-ORF1ab-S1188L)
   * [K1795Q](Mutatie-ORF1ab-K1795Q)
-  * [synC2749T](Mutatie-ORF1ab-synC2749T)
   * [del3675/3677](Mutatie-ORF1ab-del3675_3677)
-  * [E5662D](Mutatie-ORF1ab-E5662D)
-  * [synC12778T](Mutatie-ORF1ab-synC12778T)
-  * [synC13860T](Mutatie-ORF1ab-synC13860T)
+* [ORF3a](Eiwit-ORF3a)
+  * [G174C](Mutatie-ORF3a-G174C)
 * [ORF8](Eiwit-ORF8)
   * [E92K](Mutatie-ORF8-E92K)
-  * [ins28269/28273](Mutatie-ORF8-ins28269_28273)
 * [S](Eiwit-S)
   * [L18F](Mutatie-S-L18F)
   * [T20N](Mutatie-S-T20N)
@@ -28,3 +24,4 @@
 
 ## Bronnen
 * Faria et al. [Genomic characterisation of an emergent SARS-CoV-2 lineage in Manaus: preliminary findings](https://virological.org/t/genomic-characterisation-of-an-emergent-sars-cov-2-lineage-in-manaus-preliminary-findings/586), _virological_
+* [P.1 report](https://cov-lineages.org/global_report_P.1.html), _global report investigating novel coronavirus haplotypes_
