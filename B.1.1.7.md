@@ -22,3 +22,4 @@ Geen ernstiger ziekteverloop.
 * [Wikipedia](https://en.wikipedia.org/wiki/Lineage_B.1.1.7)
 
 ## Bronnen
+* [B.1.1.7 report](https://cov-lineages.org/global_report_B.1.1.7.html), _global report investigating novel coronavirus haplotypes_
