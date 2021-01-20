@@ -18,7 +18,7 @@ _ook wel de Britse variant, VOC 202012/01_
   * [del144/145](Mutatie-S-del144_145)
   * [N501Y](Mutatie-S-N501Y)
   * [A570D](Mutatie-S-A570D)
-  * [D614G](Mutatie-S-D614G)
+  * [D614G](Mutatie-S-D614G) *(via [B.1](Variant-B.1))*
   * [P681H](Mutatie-S-P681H)
   * [T716I](Mutatie-S-T716I)
   * [S982A](Mutatie-S-S982A)

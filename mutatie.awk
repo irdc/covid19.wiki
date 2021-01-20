@@ -30,6 +30,19 @@ FILENAME == "mutaties.csv" { next }
 	sort(varianten, alen(varianten))
 	for (i = 1; i <= alen(varianten); i++) {
 		print "* [" varianten[i] "](Variant-" varianten[i] ")"
+
+		for (k in mutaties) {
+			split(k, a, SUBSEP)
+			if (index(a[1], varianten[i]) == 1 && a[1] != varianten[i] && !contains(v, a[1])) {
+				v[alen(v) + 1] = a[1]
+			}
+		}
+
+		l = alen(v)
+		for (j = 1; j <= l; j++) {
+			print "  * [" v[j] "](Variant-" v[j] ")"
+			delete v[j]
+		}
 	}
 	print ""
 

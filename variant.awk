@@ -18,8 +18,8 @@ FILENAME == "mutaties.csv" { next }
 	sub(/\.md/, "", variant)
 
 	for (k in mutaties) {
-		if (substr(k, 1, length(variant) + 1) == variant SUBSEP) {
-			split(k, a, SUBSEP)
+		split(k, a, SUBSEP)
+		if (index(variant, a[1]) == 1) {
 			if (!contains(eiwitten, a[2])) eiwitten[alen(eiwitten) + 1] = a[2]
 		}
 	}
@@ -29,14 +29,17 @@ FILENAME == "mutaties.csv" { next }
 		print "* [" eiwitten[i] "](Eiwit-" eiwitten[i] ")"
 
 		for (k in mutaties) {
-			if (k == variant SUBSEP eiwitten[i] SUBSEP mutaties[k])
-				m[alen(m) + 1] = mutaties[k]
+			split(k, a, SUBSEP)
+			if (index(variant, a[1]) == 1 && a[2] == eiwitten[i] && a[3] == mutaties[k])
+				m[alen(m) + 1] = mutaties[k] SUBSEP a[1]
 		}
 
 		sortnum(m, alen(m))
 		l = alen(m)
 		for (j = 1; j <= l; j++) {
-			print "  * [" m[j] "](Mutatie-" eiwitten[i] "-" url(m[j]) ")"
+			split(m[j], a, SUBSEP)
+			via = a[2] != variant ? (" *(via [" a[2] "](Variant-" a[2] "))*") : ""
+			print "  * [" a[1] "](Mutatie-" eiwitten[i] "-" url(a[1]) ")" via
 			delete m[j]
 		}
 	}

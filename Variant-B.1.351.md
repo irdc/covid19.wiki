@@ -15,7 +15,7 @@ _ook wel de Zuid-Afrikaanse variant, 501Y.V2_
   * [K417N](Mutatie-S-K417N)
   * [E484K](Mutatie-S-E484K)
   * [N501Y](Mutatie-S-N501Y)
-  * [D614G](Mutatie-S-D614G)
+  * [D614G](Mutatie-S-D614G) *(via [B.1](Variant-B.1))*
   * [A701V](Mutatie-S-A701V)
 
 ## Immuniteit
