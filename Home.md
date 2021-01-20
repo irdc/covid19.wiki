@@ -1,7 +1,1 @@
-Welcome to the covid19 wiki!
-
-# SARS-CoV-2
-## Eiwitten
-* [S](S-eiwit)
-## Varianten
-## Mutaties
+Welcome op de covid19 wiki! Zie de sidebar voor links.
