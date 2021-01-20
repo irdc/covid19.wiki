@@ -1,3 +1,8 @@
+* Vaccins
+  * [BNT-162b2](BNT-162b2)
+  * [mRNA-1273](mRNA-1273)
+  * [ChAdOx1](ChAdOx1)
+  * [Ad26.COV2.S](Ad26.COV2.S)
 * Varianten
   * [Europese variant](Europese%20variant)
   * [B.1.1.7](B.1.1.7)
