@@ -23,6 +23,7 @@ index(FILENAME, ".csv") == length(FILENAME) - 3 { next }
 	split(mutatie, a, "-")
 	eiwit = a[1]
 	mutatie = a[2]
+	gsub("_", "/", mutatie)
 
 	for (k in mutaties) {
 		split(k, a, SUBSEP)
