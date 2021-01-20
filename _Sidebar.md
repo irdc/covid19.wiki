@@ -6,8 +6,9 @@
 * Varianten
   * [Europese variant](Europese%20variant)
   * [B.1.1.7](B.1.1.7)
-  * [B.1.351](B.1.351)
+  * [B.1.1.28](B.1.1.28)
   * [B.1.1.248](B.1.1.248)
+  * [B.1.351](B.1.351)
 * Mutaties
   * [S](S-eiwit)
     * [del69/70](S%3Adel69/70)
