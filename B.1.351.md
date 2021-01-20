@@ -1,4 +1,4 @@
-_ook wel de Zuid-Afrikaanse variant_
+_ook wel de Zuid-Afrikaanse variant, 501Y.V2_
 
 ## Mutaties
 * [S](S-eiwit)
@@ -13,3 +13,4 @@ _ook wel de Zuid-Afrikaanse variant_
 
 ## Bronnen
 * Tegally et al. [Emergence and rapid spread of a new severe acute respiratory syndrome-related coronavirus 2 (SARS-CoV-2) lineage with multiple spike mutations in South Africa](https://doi.org/10.1101/2020.12.21.20248640), _medRxiv_.
+* [B.1.351 report](https://cov-lineages.org/global_report_B.1.351.html), _global report investigating novel coronavirus haplotypes_
