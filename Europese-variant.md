@@ -1,10 +1,10 @@
-# Mutaties
+## Mutaties
 * [D614G](D614G)
 
-# Immuniteit
+## Immuniteit
 Door stabilisatie van [S-eiwit](S-eiwit) besmettelijker.
 
-# Kliniek
+## Kliniek
 Waarschijnlijk ongewijzigd ziekteverloop
 
-# Bronnen
+## Bronnen
