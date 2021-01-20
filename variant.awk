@@ -3,11 +3,15 @@ BEGIN {
 	update = 0
 }
 
+FILENAME == "varianten.csv" && FNR > 1 {
+	varianten[$1, $2] = $3
+}
+
 FILENAME == "mutaties.csv" && FNR > 1 {
 	mutaties[$1, $2, $3] = $3
 }
 
-FILENAME == "mutaties.csv" { next }
+index(FILENAME, ".csv") == length(FILENAME) - 3 { next }
 
 /^## Mutaties/ && update == 0 {
 	update = 1
@@ -19,7 +23,7 @@ FILENAME == "mutaties.csv" { next }
 
 	for (k in mutaties) {
 		split(k, a, SUBSEP)
-		if (index(variant, a[1]) == 1) {
+		if (variant == a[1] || isparent(variant, a[1], varianten)) {
 			if (!contains(eiwitten, a[2])) eiwitten[alen(eiwitten) + 1] = a[2]
 		}
 	}
@@ -30,7 +34,7 @@ FILENAME == "mutaties.csv" { next }
 
 		for (k in mutaties) {
 			split(k, a, SUBSEP)
-			if (index(variant, a[1]) == 1 && a[2] == eiwitten[i] && a[3] == mutaties[k])
+			if ((variant == a[1] || isparent(variant, a[1], varianten)) && a[2] == eiwitten[i])
 				m[alen(m) + 1] = mutaties[k] SUBSEP a[1]
 		}
 

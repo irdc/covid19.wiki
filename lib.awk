@@ -53,3 +53,15 @@ function sortnum(a, n,		i, j, hold) {
 	delete a[0]
 }
 
+function isparent(c, p, rel,	k, a) {
+	if ((c SUBSEP p) in rel)
+		return 1 == 1
+
+	for (k in rel) {
+		split(k, a, SUBSEP)
+		if (a[2] == p && isparent(c, a[1], rel))
+			return 1 == 1
+	}
+
+	return 1 == 0
+}
