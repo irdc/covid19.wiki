@@ -1,3 +1,5 @@
+_ook wel de Braziliaanse variant, B.1.1.28(K417T/E484K/N501Y), B.1.1.28.1, 501Y.V3_
+
 ## Mutaties <!-- Deze sectie wordt automatisch bijgewerkt door variant.awk -->
 * [N](Eiwit-N)
   * [P80R](Mutatie-N-P80R)

@@ -1,3 +1,5 @@
+_ook wel de Braziliaanse variant, B.1.1.28(E484K), B.1.1.28.2_
+
 ## Mutaties <!-- Deze sectie wordt automatisch bijgewerkt door variant.awk -->
 * [N](Eiwit-N)
   * [A119S](Mutatie-N-A119S)
