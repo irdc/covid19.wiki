@@ -1,7 +1,6 @@
 _ook wel de Zuid-Afrikaanse variant, 501Y.V2_
 
-## Mutaties
-<!-- Deze sectie wordt automatisch bijgewerkt door variant.awk -->
+## Mutaties <!-- Deze sectie wordt automatisch bijgewerkt door variant.awk -->
 * [E](E-eiwit)
   * [P71L](E%3AP71L)
 * [N](N-eiwit)

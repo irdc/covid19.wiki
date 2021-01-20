@@ -13,8 +13,7 @@ FILENAME == "mutaties.csv" { next }
 
 /^\* Varianten/ && update == 0 {
 	update = 1
-	print
-	print "<!-- Deze sectie wordt automatisch bijgewerkt door sidebar.awk -->"
+	print "* Varianten <!-- Deze sectie wordt automatisch bijgewerkt door sidebar.awk -->"
 
 	sort(varianten, alen(varianten))
 	for (i = 1; i <= alen(varianten); i++)
@@ -25,8 +24,7 @@ FILENAME == "mutaties.csv" { next }
 
 /^\* Mutaties/ && update == 0 {
 	update = 1
-	print
-	print "<!-- Deze sectie wordt automatisch bijgewerkt door sidebar.awk -->"
+	print "* Mutaties <!-- Deze sectie wordt automatisch bijgewerkt door sidebar.awk -->"
 
 	sort(eiwitten, alen(eiwitten))
 	for (i = 1; i <= alen(eiwitten); i++) {

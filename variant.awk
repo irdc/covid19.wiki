@@ -11,8 +11,7 @@ FILENAME == "mutaties.csv" { next }
 
 /^## Mutaties/ && update == 0 {
 	update = 1
-	print
-	print "<!-- Deze sectie wordt automatisch bijgewerkt door variant.awk -->"
+	print "## Mutaties <!-- Deze sectie wordt automatisch bijgewerkt door variant.awk -->"
 
 	variant = FILENAME
 	sub(/\.md/, "", variant)

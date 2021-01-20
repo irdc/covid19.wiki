@@ -1,7 +1,6 @@
 _ook wel de Britse variant, VOC 202012/01_
 
-## Mutaties
-<!-- Deze sectie wordt automatisch bijgewerkt door variant.awk -->
+## Mutaties <!-- Deze sectie wordt automatisch bijgewerkt door variant.awk -->
 * [N](N-eiwit)
   * [D3L](N%3AD3L)
   * [S235F](N%3AS235F)

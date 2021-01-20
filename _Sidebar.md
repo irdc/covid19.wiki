@@ -3,8 +3,7 @@
   * [mRNA-1273](mRNA-1273)
   * [ChAdOx1](ChAdOx1)
   * [Ad26.COV2.S](Ad26.COV2.S)
-* Varianten
-<!-- Deze sectie wordt automatisch bijgewerkt door sidebar.awk -->
+* Varianten <!-- Deze sectie wordt automatisch bijgewerkt door sidebar.awk -->
   * [B.1.1.7](B.1.1.7)
   * [B.1.351](B.1.351)
 * Mutaties
