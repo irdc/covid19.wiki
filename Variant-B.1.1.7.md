@@ -1,5 +1,11 @@
 _ook wel de Britse variant, VOC 202012/01_
 
+## Immuniteit
+Sterk besmettelijker.
+
+## Kliniek
+Geen ernstiger ziekteverloop.
+
 ## Mutaties <!-- Deze sectie wordt automatisch bijgewerkt door variant.awk -->
 * [N](Eiwit-N)
   * [D3L](Mutatie-N-D3L)
@@ -24,12 +30,6 @@ _ook wel de Britse variant, VOC 202012/01_
   * [S982A](Mutatie-S-S982A)
   * [D1118H](Mutatie-S-D1118H)
 
-## Immuniteit
-
-
-## Kliniek
-Geen ernstiger ziekteverloop.
-
 ## Zie ook
 * [S-dropout](S-dropout)
 * [Wikipedia](https://en.wikipedia.org/wiki/Lineage_B.1.1.7)
@@ -37,3 +37,5 @@ Geen ernstiger ziekteverloop.
 ## Bronnen
 * Rambaut et al. [Preliminary genomic characterisation of an emergent SARS-CoV-2 lineage in the UK defined by a novel set of spike mutations](https://virological.org/t/preliminary-genomic-characterisation-of-an-emergent-sars-cov-2-lineage-in-the-uk-defined-by-a-novel-set-of-spike-mutations/563), _virological_
 * [B.1.1.7 report](https://cov-lineages.org/global_report_B.1.1.7.html), _global report investigating novel coronavirus haplotypes_
+* Santos et al. [The high infectivity of SARS-CoV-2 B.1.1.7 is associated with increased interaction force between Spike-ACE2 caused by the viral N501Y mutation](https://www.biorxiv.org/content/10.1101/2020.12.29.424708v1), _bioRxiv_
+* Walker et al. [Increased infections, but not viral burden, with a new SARS-CoV-2 variant](https://www.medrxiv.org/content/10.1101/2021.01.13.21249721v1), _medRxiv_
