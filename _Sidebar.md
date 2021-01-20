@@ -62,6 +62,7 @@
     * [T1027I](Mutatie-S-T1027I)
     * [D1118H](Mutatie-S-D1118H)
     * [S1147L](Mutatie-S-S1147L)
+    * [V1176F](Mutatie-S-V1176F)
     * [M1229I](Mutatie-S-M1229I)
 * Tests
   * [S-dropout](S-dropout)

@@ -21,6 +21,7 @@
   * [D614G](Mutatie-S-D614G) *(via [B.1](Variant-B.1))*
   * [H655Y](Mutatie-S-H655Y)
   * [T1027I](Mutatie-S-T1027I)
+  * [V1176F](Mutatie-S-V1176F) *(via [B.1.1.28](Variant-B.1.1.28))*
 
 ## Bronnen
 * Faria et al. [Genomic characterisation of an emergent SARS-CoV-2 lineage in Manaus: preliminary findings](https://virological.org/t/genomic-characterisation-of-an-emergent-sars-cov-2-lineage-in-manaus-preliminary-findings/586), _virological_
