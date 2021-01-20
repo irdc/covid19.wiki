@@ -25,4 +25,5 @@
 
 ## Bronnen
 * Faria et al. [Genomic characterisation of an emergent SARS-CoV-2 lineage in Manaus: preliminary findings](https://virological.org/t/genomic-characterisation-of-an-emergent-sars-cov-2-lineage-in-manaus-preliminary-findings/586), _virological_
+* Naveca et al. [Phylogenetic relationship of SARS-CoV-2 sequences from Amazonas with emerging Brazilian variants harboring mutations E484K and N501Y in the Spike protein](https://virological.org/t/phylogenetic-relationship-of-sars-cov-2-sequences-from-amazonas-with-emerging-brazilian-variants-harboring-mutations-e484k-and-n501y-in-the-spike-protein/585), _virological_
 * [P.1 report](https://cov-lineages.org/global_report_P.1.html), _global report investigating novel coronavirus haplotypes_
