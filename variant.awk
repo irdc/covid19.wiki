@@ -14,6 +14,7 @@ FILENAME == "mutaties.csv" { next }
 	print "## Mutaties <!-- Deze sectie wordt automatisch bijgewerkt door variant.awk -->"
 
 	variant = FILENAME
+	sub(/Variant-/, "", variant)
 	sub(/\.md/, "", variant)
 
 	for (k in mutaties) {
@@ -25,7 +26,7 @@ FILENAME == "mutaties.csv" { next }
 
 	sort(eiwitten, alen(eiwitten))
 	for (i = 1; i <= alen(eiwitten); i++) {
-		print "* [" eiwitten[i] "](" eiwitten[i] "-eiwit)"
+		print "* [" eiwitten[i] "](Eiwit-" eiwitten[i] ")"
 
 		for (k in mutaties) {
 			if (k == variant SUBSEP eiwitten[i] SUBSEP mutaties[k])
@@ -35,7 +36,7 @@ FILENAME == "mutaties.csv" { next }
 		sortnum(m, alen(m))
 		l = alen(m)
 		for (j = 1; j <= l; j++) {
-			print "  * [" m[j] "](" url(eiwitten[i] ":" m[j]) ")"
+			print "  * [" m[j] "](Mutatie-" eiwitten[i] "-" url(m[j]) ")"
 			delete m[j]
 		}
 	}

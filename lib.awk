@@ -1,6 +1,6 @@
 function url(s) {
 	gsub(":", "%3A", s)
-	gsub("/", "-", s)
+	gsub("/", "_", s)
 	return s
 }
 

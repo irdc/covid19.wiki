@@ -1,21 +1,21 @@
 _ook wel de Zuid-Afrikaanse variant, 501Y.V2_
 
 ## Mutaties <!-- Deze sectie wordt automatisch bijgewerkt door variant.awk -->
-* [E](E-eiwit)
-  * [P71L](E%3AP71L)
-* [N](N-eiwit)
-  * [T205I](N%3AT205I)
-* [ORF1a](ORF1a-eiwit)
-  * [K1655N](ORF1a%3AK1655N)
-* [S](S-eiwit)
-  * [L18F](S%3AL18F)
-  * [D80A](S%3AD80A)
-  * [D215G](S%3AD215G)
-  * [R246I](S%3AR246I)
-  * [K417N](S%3AK417N)
-  * [E484K](S%3AE484K)
-  * [N501Y](S%3AN501Y)
-  * [A701V](S%3AA701V)
+* [E](Eiwit-E)
+  * [P71L](Mutatie-E-P71L)
+* [N](Eiwit-N)
+  * [T205I](Mutatie-N-T205I)
+* [ORF1a](Eiwit-ORF1a)
+  * [K1655N](Mutatie-ORF1a-K1655N)
+* [S](Eiwit-S)
+  * [L18F](Mutatie-S-L18F)
+  * [D80A](Mutatie-S-D80A)
+  * [D215G](Mutatie-S-D215G)
+  * [R246I](Mutatie-S-R246I)
+  * [K417N](Mutatie-S-K417N)
+  * [E484K](Mutatie-S-E484K)
+  * [N501Y](Mutatie-S-N501Y)
+  * [A701V](Mutatie-S-A701V)
 
 ## Immuniteit
 Ongevoelig voor meerdere klassen monoclonale antilichamen.  Convalescent

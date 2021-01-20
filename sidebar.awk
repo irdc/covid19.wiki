@@ -21,7 +21,7 @@ FILENAME == "mutaties.csv" { next }
 
 	sort(varianten, alen(varianten))
 	for (i = 1; i <= alen(varianten); i++)
-		print "  * [" varianten[i] "](" varianten[i] ")"
+		print "  * [" varianten[i] "](Variant-" varianten[i] ")"
 
 	next
 }
@@ -32,7 +32,7 @@ FILENAME == "mutaties.csv" { next }
 
 	sort(eiwitten, alen(eiwitten))
 	for (i = 1; i <= alen(eiwitten); i++) {
-		print "  * [" eiwitten[i] "](" eiwitten[i] "-eiwit)"
+		print "  * [" eiwitten[i] "](Eiwit-" eiwitten[i] ")"
 
 		for (k in mutaties) {
 			if (k == eiwitten[i] SUBSEP mutaties[k])
@@ -42,7 +42,7 @@ FILENAME == "mutaties.csv" { next }
 		sortnum(m, alen(m))
 		l = alen(m)
 		for (j = 1; j <= l; j++) {
-			print "    * [" m[j] "](" url(eiwitten[i] ":" m[j]) ")"
+			print "    * [" m[j] "](Mutatie-" eiwitten[i] "-" url(m[j]) ")"
 			delete m[j]
 		}
 	}
