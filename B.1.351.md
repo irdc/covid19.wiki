@@ -1,0 +1,13 @@
+## Mutaties
+* [S](S-eiwit)
+  * [L18F](S%3AL18F)
+  * [D80A](S%3AD80A)
+  * [D215G](S%3AD215G)
+  * [R246I](S%3AR246I)
+  * [K417N](S%3AK417N)
+  * [E484K](S%3AE484K)
+  * [N501Y](S%3AN501Y)
+  * [A701V](S%3AA701V)
+
+## Bronnen
+* Tegally et al. [Emergence and rapid spread of a new severe acute respiratory syndrome-related coronavirus 2 (SARS-CoV-2) lineage with multiple spike mutations in South Africa](https://doi.org/10.1101/2020.12.21.20248640), _medRxiv_.
