@@ -1,6 +1,6 @@
 _ook wel de Britse variant, VOC 202012/01_
 
-## Mutaties
+## Mutaties (tov [Europese variant](Europese variant))
 * [del69/70](del69/70)
 * [del144/145](del144/145)
 * [N501Y](N501Y)
