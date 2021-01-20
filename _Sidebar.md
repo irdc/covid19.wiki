@@ -6,8 +6,7 @@
 * Varianten <!-- Deze sectie wordt automatisch bijgewerkt door sidebar.awk -->
   * [B.1.1.7](B.1.1.7)
   * [B.1.351](B.1.351)
-* Mutaties
-<!-- Deze sectie wordt automatisch bijgewerkt door sidebar.awk -->
+* Mutaties <!-- Deze sectie wordt automatisch bijgewerkt door sidebar.awk -->
   * [E](E-eiwit)
     * [P71L](E%3AP71L)
   * [N](N-eiwit)
