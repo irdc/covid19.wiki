@@ -1,14 +1,15 @@
 _ook wel de Britse variant, VOC 202012/01_
 
 ## Mutaties (tov [Europese variant](Europese%20variant))
-* [del69/70](del69/70)
-* [del144/145](del144/145)
-* [N501Y](N501Y)
-* [A570D](A570D)
-* [P681H](P681H)
-* [T716I](T716I)
-* [S982A](S982A)
-* [D1118H](D1118H)
+* [S](S-eiwit)
+  * [del69/70](S%3Adel69/70)
+  * [del144/145](S%3Adel144/145)
+  * [N501Y](S%3AN501Y)
+  * [A570D](S%3AA570D)
+  * [P681H](S%3AP681H)
+  * [T716I](S%3AT716I)
+  * [S982A](S%3AS982A)
+  * [D1118H](S%3AD1118H)
 
 ## Immuniteit
 
