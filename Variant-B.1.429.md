@@ -2,10 +2,10 @@ _ook wel de Californische variant, CAL.20C_
 
 ## Epidemiologie
 Mogelijk besmettelijker, sterke relatieve toename in Californië sinds
-november 2020<sup>1</sup>.
+november 2020.<sup>1</sup>
 
 ## Kliniek
-Waarschijnlijk onveranderd ziekteverloop<sup>1</sup>.
+Waarschijnlijk onveranderd ziekteverloop.<sup>1</sup>
 
 ## Mutaties <!-- Deze sectie wordt automatisch bijgewerkt door variant.awk -->
 * [N](Eiwit-N)

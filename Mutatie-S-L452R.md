@@ -1,5 +1,5 @@
 Mutatie op het [RBD](RBD) geassocieerd met verlaagde gevoeligheid voor
-sommige monoclonale antilichamen<sup>1</sup>.
+sommige monoclonale antilichamen.<sup>1</sup>
 
 ## Varianten <!-- Deze sectie wordt automatisch bijgewerkt door mutatie.awk -->
 * [B.1.429](Variant-B.1.429)

@@ -1,4 +1,4 @@
-Stabiliseert [S-eiwit](S-eiwit).
+Stabiliseert [S-eiwit](S-eiwit).<sup>1</sup>
 
 ## Varianten <!-- Deze sectie wordt automatisch bijgewerkt door mutatie.awk -->
 * [B.1](Variant-B.1)
@@ -11,4 +11,4 @@ Stabiliseert [S-eiwit](S-eiwit).
   * [P.2](Variant-P.2)
 
 ## Bronnen
-* Plante et al. [Spike mutation D614G alters SARS-CoV-2 fitness](https://www.nature.com/articles/s41586-020-2895-3), _Nature_
+1. Plante et al. [Spike mutation D614G alters SARS-CoV-2 fitness](https://www.nature.com/articles/s41586-020-2895-3), _Nature_
