@@ -1,3 +1,4 @@
+* [Start](Home)
 * Vaccins
   * [BNT-162b2](BNT-162b2)
   * [mRNA-1273](mRNA-1273)
@@ -72,5 +73,6 @@
     * [S1147L](Mutatie-S-S1147L)
     * [V1176F](Mutatie-S-V1176F)
     * [M1229I](Mutatie-S-M1229I)
-* Tests
+* Glossarium
+  * [RBD](RBD)
   * [S-dropout](S-dropout)
