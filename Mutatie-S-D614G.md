@@ -6,6 +6,7 @@ Stabiliseert [S-eiwit](S-eiwit).
   * [B.1.1.298](Variant-B.1.1.298)
   * [B.1.1.7](Variant-B.1.1.7)
   * [B.1.351](Variant-B.1.351)
+  * [B.1.429](Variant-B.1.429)
   * [P.1](Variant-P.1)
   * [P.2](Variant-P.2)
 
