@@ -1,9 +1,9 @@
 * [Start](Home)
 * Vaccins
-  * [BNT-162b2](BNT-162b2)
-  * [mRNA-1273](mRNA-1273)
-  * [ChAdOx1](ChAdOx1)
-  * [Ad26.COV2.S](Ad26.COV2.S)
+  * [BNT-162b2](Vaccin-BNT-162b2)
+  * [mRNA-1273](Vaccin-mRNA-1273)
+  * [ChAdOx1](Vaccin-ChAdOx1)
+  * [Ad26.COV2.S](Vaccin-Ad26.COV2.S)
 * Varianten <!-- Deze sectie wordt automatisch bijgewerkt door sidebar.awk -->
   * [B.1](Variant-B.1)
   * [B.1.1.28](Variant-B.1.1.28)
