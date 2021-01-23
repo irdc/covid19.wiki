@@ -1,0 +1,1 @@
+Receptor binding domain, dwz. het actieve deel van het [S-eiwit](Eiwit-S) wat bind met de ACE2-receptor op vatbare cellen.
